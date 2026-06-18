@@ -28,6 +28,7 @@ dmypy.json
 venv/
 virtualenv/
 
+
 # ==================== Environment Variables ====================
 .env
 .env.local
