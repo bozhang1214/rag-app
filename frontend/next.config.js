@@ -4,7 +4,7 @@ const nextConfig = {
     return [
       {
         source: '/api/:path*',
-        destination: 'http://backend:8000/:path*', // 在容器内可用
+        destination: 'http://shared-backend:8000/:path*',
       },
     ];
   },
